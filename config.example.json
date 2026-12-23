@@ -1,0 +1,16 @@
+{
+  "accounts": [
+    {
+      "address": "GAIH3ULLFQ4DGSECF2AR555KZ4KNDGEKN4AFI4SU2M7B43MGK3QJZNSR",
+      "label": "Friendbot (testnet funder)",
+      "role": "watch"
+    }
+  ],
+  "asset_thresholds": {
+    "USDC": 100
+  },
+  "large_payment_threshold": 1000,
+  "max_alerts_per_account": 5,
+  "network": "testnet",
+  "state_file": ".stellar-orbit-state.json"
+}
