@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+config.json
+.stellar-orbit-state.json
+.stellar-orbit-state.json.tmp
+.DS_Store
